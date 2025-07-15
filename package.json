@@ -4,7 +4,8 @@
   "description": "Comprehensive voicebot management platform with MCP agent framework",
   "private": true,
   "workspaces": [
-    "apps/*",
+    "apps/frontend",
+    "apps/api",
     "packages/*"
   ],
   "scripts": {

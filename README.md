@@ -52,6 +52,34 @@ This platform enables users to create sophisticated voice-based AI assistants th
    npm run dev
    ```
 
+## Testing
+
+### Frontend E2E Testing
+
+The project includes a comprehensive Playwright test suite located in `test-frontend/` that validates all major frontend functionality:
+
+**Run tests locally:**
+```bash
+cd test-frontend
+npm install
+npm run dev  # Starts Next.js dev server
+npx playwright test  # Runs E2E tests
+```
+
+**Test coverage includes:**
+- ✅ Dashboard metrics and navigation
+- ✅ Agent management (search, filtering, cards)  
+- ✅ Conversation tracking and table display
+- ✅ Cross-browser testing (Chrome, Firefox, Safari)
+- ✅ Mobile responsiveness validation
+- ✅ Phone number and duration formatting
+- ✅ Status badge display
+
+**Test reports:**
+- HTML reports available at `http://localhost:9323` after test execution
+- Screenshots and videos captured for failed tests
+- Detailed error context and debugging information
+
 ## Prerequisites
 
 - Node.js 18+ and npm 8+
