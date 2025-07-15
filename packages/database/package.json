@@ -1,0 +1,32 @@
+{
+  "name": "@voicebot/database",
+  "version": "0.1.0",
+  "description": "Database schemas, migrations, and ORM for Cloudflare D1",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "migrate": "wrangler d1 migrations apply",
+    "migrate:create": "wrangler d1 migrations create",
+    "lint": "eslint src/**/*.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.20231016.0",
+    "drizzle-orm": "^0.29.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.20.4",
+    "wrangler": "^3.15.0",
+    "tsup": "^7.2.0",
+    "typescript": "^5.2.2",
+    "@types/node": "^20.8.0",
+    "eslint": "^8.50.0",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0"
+  }
+}

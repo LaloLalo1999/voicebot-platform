@@ -1,0 +1,60 @@
+name = "voicebot-api"
+main = "src/index.ts"
+compatibility_date = "2023-10-16"
+node_compat = true
+
+[env.development]
+name = "voicebot-api-dev"
+
+[env.staging]
+name = "voicebot-api-staging"
+
+[env.production]
+name = "voicebot-api-prod"
+
+# D1 Database bindings
+[[d1_databases]]
+binding = "DB"
+database_name = "voicebot-platform"
+database_id = ""  # Will be populated after creating the database
+
+# KV namespace bindings
+[[kv_namespaces]]
+binding = "CACHE"
+id = ""  # Will be populated after creating the namespace
+preview_id = ""
+
+# Vectorize binding for semantic search
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "voicebot-embeddings"
+
+# R2 bucket for audio storage
+[[r2_buckets]]
+binding = "AUDIO_STORAGE"
+bucket_name = "voicebot-audio"
+
+# Environment variables
+[vars]
+ENVIRONMENT = "development"
+API_VERSION = "v1"
+
+# Secrets (set via wrangler secret put)
+# TWILIO_ACCOUNT_SID
+# TWILIO_AUTH_TOKEN
+# GOOGLE_AI_API_KEY
+# JWT_SECRET
+
+# Routes for custom domain (optional)
+# routes = [
+#   { pattern = "api.voicebot.example.com/*", zone_name = "example.com" }
+# ]
+
+# Durable Objects (if needed for real-time features)
+# [[durable_objects.bindings]]
+# name = "CONVERSATION_MANAGER"
+# class_name = "ConversationManager"
+
+# Analytics engine binding (optional)
+# [[analytics_engine_datasets]]
+# binding = "ANALYTICS"

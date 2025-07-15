@@ -1,0 +1,46 @@
+{
+  "name": "voicebot-platform",
+  "version": "0.1.0",
+  "description": "Comprehensive voicebot management platform with MCP agent framework",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "type-check": "turbo run type-check",
+    "clean": "turbo run clean",
+    "deploy": "turbo run deploy",
+    "setup": "./scripts/setup.sh"
+  },
+  "devDependencies": {
+    "turbo": "^1.10.16",
+    "@types/node": "^20.8.0",
+    "typescript": "^5.2.2",
+    "prettier": "^3.0.3",
+    "eslint": "^8.50.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LaloLalo1999/voicebot-platform.git"
+  },
+  "keywords": [
+    "voicebot",
+    "ai",
+    "mcp",
+    "twilio",
+    "cloudflare",
+    "voice-assistant",
+    "conversational-ai"
+  ],
+  "author": "Eduardo Garcia",
+  "license": "MIT"
+}
