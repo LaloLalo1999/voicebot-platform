@@ -11,7 +11,7 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "hono": "^3.9.0",
+    "hono": "^4.12.23",
     "@cloudflare/workers-types": "^4.20231016.0",
     "@google-cloud/speech": "^6.0.0",
     "@google-cloud/text-to-speech": "^5.0.0",
